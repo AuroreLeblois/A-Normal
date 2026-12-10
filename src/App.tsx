@@ -21,6 +21,8 @@ function PageViewTracker() {
   const location = useLocation()
 
   useEffect(() => {
+    if (location.pathname !== '/') return
+
     const goatcounter = (window as GoatCounterWindow).goatcounter
     const path = `${window.location.pathname}${window.location.search}${window.location.hash}`
 
@@ -45,7 +47,7 @@ function PageViewTracker() {
       window.clearInterval(interval)
       window.clearTimeout(timeout)
     }
-  }, [location.pathname, location.search, location.hash])
+  }, [location.pathname])
 
   return null
 }
