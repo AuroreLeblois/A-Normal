@@ -214,10 +214,11 @@ export const en: TranslationSchema = {
         portraitAlt: 'Aurore Darcissac',
       },
       stats: [
-        { value: '12', label: 'Sessions played' },
+        { value: '15', label: 'Sessions played' },
         { value: '200', label: 'Pages of content' },
         { value: '16', label: 'Free resources' },
         { value: '13', label: 'Archived NPCs' },
+        { value: '1', label: 'Novel in progress · 140 pages' },
       ],
       author: {
         eyebrow: 'The creator',
@@ -255,6 +256,12 @@ export const en: TranslationSchema = {
             label: 'Steam game',
             title: 'Steam game',
             text: 'The game exploring the universe before the role-playing game events is currently in development.',
+          },
+          {
+            icon: '📖',
+            label: 'Novel in progress',
+            title: 'The Nonconformists',
+            text: 'A dystopian science-fiction novel blending psychological drama, investigation, and suspense. The story takes place after the events of the role-playing game. Writing is underway, and the manuscript already spans 140 pages.',
           },
         ],
       },

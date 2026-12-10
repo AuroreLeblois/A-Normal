@@ -214,10 +214,11 @@ export const fr = {
         portraitAlt: 'Aurore Darcissac',
       },
       stats: [
-        { value: '12', label: 'Sessions jouées' },
+        { value: '15', label: 'Sessions jouées' },
         { value: '200', label: 'Pages de contenu' },
         { value: '16', label: 'Ressources libres' },
         { value: '13', label: 'PNJ archivés' },
+        { value: '1', label: 'Roman en cours · 140 pages' },
       ],
       author: {
         eyebrow: 'La créatrice',
@@ -255,6 +256,12 @@ export const fr = {
             label: 'Le jeu Steam',
             title: 'Le jeu Steam',
             text: "Le jeu qui parle de l'univers avant les événements du jeu de rôle est en cours de développement.",
+          },
+          {
+            icon: '📖',
+            label: 'Roman en cours',
+            title: 'Les non-conformes',
+            text: "Roman de science-fiction dystopique, mêlant drame psychologique, enquête et suspense. L'intrigue se déroule après les événements du jeu de rôle. La rédaction est en cours : le manuscrit compte déjà 140 pages.",
           },
         ],
       },
