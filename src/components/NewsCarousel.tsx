@@ -11,6 +11,7 @@ function NewsCarousel() {
   const [isOpen, setIsOpen] = useState(false)
   const news = t.home.news.items
   const activeNews = news[activeIndex]
+  const wrappedImageSrc = `${import.meta.env.BASE_URL}images/buymeacoffee-wrapped-2026.png`
 
   useEffect(() => {
     if (isPaused || isOpen || news.length < 2) return
@@ -66,7 +67,7 @@ function NewsCarousel() {
           }}
         >
           <button className="news-slide" type="button" onClick={() => setIsOpen(true)}>
-            <img src="/images/buymeacoffee-wrapped-2026.png" alt="" className="news-slide-image" />
+            <img src={wrappedImageSrc} alt="" className="news-slide-image" />
             <span className="news-slide-content">
               <span className="news-slide-date">{activeNews.date}</span>
               <span className="news-slide-title">{activeNews.title}</span>
@@ -89,7 +90,7 @@ function NewsCarousel() {
         <div className="news-modal" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
           <button className="news-modal-close" type="button" onClick={() => setIsOpen(false)} aria-label={t.home.news.close}>×</button>
           <div className="news-modal-inner">
-            <img src="/images/buymeacoffee-wrapped-2026.png" alt="" className="news-modal-image" />
+            <img src={wrappedImageSrc} alt="" className="news-modal-image" />
             <div className="news-modal-copy">
               <span className="news-slide-date">{activeNews.date}</span>
               <h2 id="news-modal-title">{activeNews.title}</h2>
