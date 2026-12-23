@@ -8,9 +8,25 @@ import './App.css'
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     const swUrl = `${import.meta.env.BASE_URL}sw.js`
-    void navigator.serviceWorker.register(swUrl).catch(() => {
-      // Keep app startup resilient if service worker registration fails.
+    const hadController = Boolean(navigator.serviceWorker.controller)
+    let hasReloaded = false
+
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || hasReloaded) return
+
+      hasReloaded = true
+      void caches
+        .keys()
+        .then((cacheNames) => Promise.all(cacheNames.map((cacheName) => caches.delete(cacheName))) )
+        .finally(() => window.location.reload())
     })
+
+    void navigator.serviceWorker
+      .register(swUrl)
+      .then((registration) => registration.update())
+      .catch(() => {
+        // Keep app startup resilient if service worker registration fails.
+      })
   })
 }
 

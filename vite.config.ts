@@ -45,11 +45,12 @@ export default defineConfig(({ command }) => ({
             }
           },
           {
-            // Images et polices - CacheFirst (30 jours)
+            // Images et polices - NetworkFirst pour éviter de conserver un ancien visuel
             urlPattern: /\.(?:png|jpg|jpeg|svg|gif|webp|ico|woff|woff2)$/,
-            handler: 'CacheFirst',
+            handler: 'NetworkFirst',
             options: {
-              cacheName: 'images-fonts',
+              cacheName: 'images-fonts-v2',
+              networkTimeoutSeconds: 5,
               expiration: {
                 maxEntries: 100,
                 maxAgeSeconds: 60 * 60 * 24 * 30 // 30 jours
