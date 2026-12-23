@@ -3,6 +3,10 @@
 Site de téléchargement de ressources PDF en lien avec l'univers du RPG **A/Normal** par Aurore Darcissac.
 https://auroreleblois.github.io/A-Normal/
 
+## Statistiques
+
+Le comptage des visites est disponible sur [GoatCounter](https://anormal.goatcounter.com/).
+
 ## Documents disponibles
 
 ### Ressources vierges
