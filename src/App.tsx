@@ -21,8 +21,6 @@ function PageViewTracker() {
   const location = useLocation()
 
   useEffect(() => {
-    if (location.pathname !== '/') return
-
     const goatcounter = (window as GoatCounterWindow).goatcounter
     const path = `${window.location.pathname}${window.location.search}${window.location.hash}`
 
@@ -47,7 +45,41 @@ function PageViewTracker() {
       window.clearInterval(interval)
       window.clearTimeout(timeout)
     }
-  }, [location.pathname])
+  }, [location.pathname, location.search, location.hash])
+
+  return null
+}
+
+function SeoMetadata() {
+  const location = useLocation()
+  const [locale] = useLocale()
+  const titles: Record<string, string> = locale === 'fr'
+    ? {
+        '/': 'A/Normal — Ressources gratuites de jeu de rôle',
+        '/meneur': 'Ressources pour Maître du Jeu — A/Normal',
+        '/joueurs': 'Fiches et outils pour joueurs — A/Normal',
+        '/a-propos': 'À propos de A/Normal — Jeu de rôle',
+        '/mentions-legales': 'Mentions légales — A/Normal',
+      }
+    : {
+        '/': 'A/Normal — Free tabletop RPG resources',
+        '/meneur': 'Game Master resources — A/Normal',
+        '/joueurs': 'Character sheets and player tools — A/Normal',
+        '/a-propos': 'About A/Normal — Tabletop RPG',
+        '/mentions-legales': 'Legal notice — A/Normal',
+      }
+  const description = locale === 'fr'
+    ? 'Fiches, scénarios, plans et outils officiels pour jouer à A/Normal.'
+    : 'Official character sheets, scenarios, maps and tools for playing A/Normal.'
+
+  useEffect(() => {
+    const title = titles[location.pathname] ?? titles['/']
+    document.title = title
+    const meta = document.querySelector('meta[name="description"]')
+    meta?.setAttribute('content', description)
+    const canonical = document.querySelector('link[rel="canonical"]')
+    canonical?.setAttribute('href', `https://auroreleblois.github.io/A-Normal${location.pathname === '/' ? '/' : location.pathname}`)
+  }, [location.pathname, locale])
 
   return null
 }
@@ -59,6 +91,7 @@ function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <PageViewTracker />
+      <SeoMetadata />
       <Header />
       <div className="content-wrapper">
         <Suspense fallback={<div className="loading">{t.app.loading}</div>}>
