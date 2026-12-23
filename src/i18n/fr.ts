@@ -8,7 +8,7 @@ export const fr = {
   },
   nav: {
     home: 'Accueil',
-    gm: 'Meneur de Jeu',
+    gm: 'Maître du Jeu',
     players: 'Joueurs',
     about: 'À propos',
     support: 'Soutenir',
@@ -32,10 +32,10 @@ export const fr = {
       subtitle: "L'Archive des Ressources Officielles",
       body:
         "Plongez dans les strates d'un monde onirique et brutal. Les archives du jeu de rôle d'Aurore Darcissac - fiches, plans, scénarios et outils pour enrichir chaque session.",
-      ctaGm: 'Espace Meneur de Jeu',
+      ctaGm: 'Espace Maître du Jeu',
       ctaPlayers: 'Espace Joueurs',
       countdownBefore: 'Lancement Amazon dans',
-      countdownAfter: 'Livre en ligne depuis',
+      countdownAfter: 'RPG en ligne depuis',
       units: {
         days: 'jours',
         hours: 'heures',
@@ -48,9 +48,9 @@ export const fr = {
       sectionTitle: 'Choisissez votre rôle',
       gm: {
         eyebrow: 'Confidentiel',
-        title: 'Espace Meneur de Jeu',
+        title: 'Espace Maître du Jeu',
         body:
-          "Archives confidentielles réservées aux architectes de l'étrange. Fiches de PNJ, scénarios et ressources destinées au Meneur.",
+          "Archives confidentielles réservées aux architectes de l'étrange. Fiches de PNJ, scénarios et ressources destinées au Maître du Jeu.",
         spoilerWarning: 'Contient des spoilers.',
         cta: "Accéder à l'espace MJ",
       },
@@ -61,6 +61,24 @@ export const fr = {
           "Fiches de personnage vierges, plans et générateur de personnage aléatoire. Tout ce qu'il vous faut pour créer votre personnage et jouer.",
         cta: "Accéder à l'espace Joueurs",
       },
+    },
+    news: {
+      eyebrow: 'Actualités de l’univers',
+      title: 'Les dernières archives',
+      readMore: 'Lire la note',
+      controlsLabel: 'Naviguer dans les actualités',
+      previous: 'Actualité précédente',
+      next: 'Actualité suivante',
+      close: 'Fermer la note',
+      universeNote: 'Chaque étape de création ajoute une nouvelle strate à l’univers de A/Normal : un monde qui se construit entre les tables de jeu, les récits et les personnes qui le font vivre.',
+      items: [
+        {
+          date: '23 décembre 2026',
+          title: 'A/Normal a franchi un nouveau palier',
+          summary: 'Une année de soutien et de création autour de l’univers.',
+          body: 'Cette rétrospective Buy Me a Coffee marque un milestone important pour A/Normal. Les soutiens reçus cette année ont permis de continuer à développer les ressources, les récits et les fragments de cet univers étrange.',
+        },
+      ],
     },
   },
   pages: {
@@ -130,18 +148,18 @@ export const fr = {
     },
     gm: {
       badge: 'Contient des spoilers',
-      title: 'Espace Meneur de Jeu',
+      title: 'Espace Maître du Jeu',
       titlePrefix: 'Espace',
-      titleAccent: 'Meneur de Jeu',
+      titleAccent: 'Maître du Jeu',
       description:
         "Archives confidentielles réservées aux architectes de l'étrange. Accédez aux structures narratives, cartographies occultes et dossiers de PNJ pour orchestrer vos sessions.",
       backToPlayers: 'Je suis un joueur - espace Joueurs',
       gate: {
-        title: 'Espace Meneur de Jeu',
+        title: 'Espace Maître du Jeu',
         spoilerBadge: 'Contient des spoilers',
         warningTitle: 'Attention !',
         warningBody:
-          'Cette section contient des spoilers destinés uniquement au Meneur de Jeu.',
+          'Cette section contient des spoilers destinés uniquement au Maître du Jeu.',
         warningPlayers:
           "Si vous êtes un joueur, retournez à l'espace Joueurs pour préserver votre expérience de jeu.",
         confirmCta: 'Je suis le MJ - accéder au contenu',

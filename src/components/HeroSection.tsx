@@ -4,6 +4,7 @@ import { SlideAnimation, Title, Button } from 'react-kariu'
 import { AMAZON_MJ_BOOK_URL } from '../constants/links'
 import { getTranslations } from '../i18n'
 import { useLocale } from '../hooks/useLocale'
+import NewsCarousel from './NewsCarousel'
 
 const AMAZON_LAUNCH_TIMESTAMP = new Date('2026-05-15T00:00:00+02:00').getTime()
 
@@ -75,28 +76,31 @@ function HeroSection() {
               </div>
             </div>
 
-            <div className="launch-countdown" role="status" aria-live="polite">
-              <span className="launch-countdown-label">
-                {isLive ? t.home.hero.countdownAfter : t.home.hero.countdownBefore}
-              </span>
-              <div className="launch-countdown-grid">
-                <div className="launch-countdown-item">
-                  <span className="launch-countdown-value">{countdown.days}</span>
-                  <span className="launch-countdown-unit">{t.home.hero.units.days}</span>
-                </div>
-                <div className="launch-countdown-item">
-                  <span className="launch-countdown-value">{countdown.hours}</span>
-                  <span className="launch-countdown-unit">{t.home.hero.units.hours}</span>
-                </div>
-                <div className="launch-countdown-item">
-                  <span className="launch-countdown-value">{countdown.minutes}</span>
-                  <span className="launch-countdown-unit">{t.home.hero.units.minutes}</span>
-                </div>
-                <div className="launch-countdown-item">
-                  <span className="launch-countdown-value">{countdown.seconds}</span>
-                  <span className="launch-countdown-unit">{t.home.hero.units.seconds}</span>
+            <div className="hero-side">
+              <div className="launch-countdown" role="status" aria-live="polite">
+                <span className="launch-countdown-label">
+                  {isLive ? t.home.hero.countdownAfter : t.home.hero.countdownBefore}
+                </span>
+                <div className="launch-countdown-grid">
+                  <div className="launch-countdown-item">
+                    <span className="launch-countdown-value">{countdown.days}</span>
+                    <span className="launch-countdown-unit">{t.home.hero.units.days}</span>
+                  </div>
+                  <div className="launch-countdown-item">
+                    <span className="launch-countdown-value">{countdown.hours}</span>
+                    <span className="launch-countdown-unit">{t.home.hero.units.hours}</span>
+                  </div>
+                  <div className="launch-countdown-item">
+                    <span className="launch-countdown-value">{countdown.minutes}</span>
+                    <span className="launch-countdown-unit">{t.home.hero.units.minutes}</span>
+                  </div>
+                  <div className="launch-countdown-item">
+                    <span className="launch-countdown-value">{countdown.seconds}</span>
+                    <span className="launch-countdown-unit">{t.home.hero.units.seconds}</span>
+                  </div>
                 </div>
               </div>
+              <NewsCarousel />
             </div>
           </div>
         </div>

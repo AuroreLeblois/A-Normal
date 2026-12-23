@@ -21,7 +21,7 @@ function PromoSection() {
               <span className="accent">version Amazon</span>
             </h2>
             <p className="promo-desc">
-              Retrouvez le livret complet du Meneur de Jeu sur Amazon, avec les
+              Retrouvez le livret complet du Maître du Jeu sur Amazon, avec les
               scénarios, dossiers de PNJ et ressources avancées pour mener vos parties.
             </p>
             <div className="promo-actions">

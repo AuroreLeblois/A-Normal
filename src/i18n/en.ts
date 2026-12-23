@@ -37,7 +37,7 @@ export const en: TranslationSchema = {
       ctaGm: 'Game Master Area',
       ctaPlayers: 'Players Area',
       countdownBefore: 'Amazon launch in',
-      countdownAfter: 'Book online for',
+      countdownAfter: 'RPG online for',
       units: {
         days: 'days',
         hours: 'hours',
@@ -63,6 +63,24 @@ export const en: TranslationSchema = {
           'Blank character sheets, maps and a random character generator. Everything you need to create your character and play.',
         cta: 'Go to Players area',
       },
+    },
+    news: {
+      eyebrow: 'Universe updates',
+      title: 'The latest archives',
+      readMore: 'Read the note',
+      controlsLabel: 'Navigate updates',
+      previous: 'Previous update',
+      next: 'Next update',
+      close: 'Close note',
+      universeNote: 'Every creative milestone adds a new layer to the A/Normal universe: a world built between game tables, stories, and the people who bring it to life.',
+      items: [
+        {
+          date: 'December 23, 2026',
+          title: 'A/Normal reached a new milestone',
+          summary: 'A year of support and creation around the universe.',
+          body: 'This Buy Me a Coffee retrospective marks an important milestone for A/Normal. The support received this year helped keep developing the resources, stories, and fragments of this strange universe.',
+        },
+      ],
     },
   },
   pages: {
